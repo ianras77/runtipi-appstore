@@ -11,8 +11,8 @@
     "automation",
     "development"
   ],
-  "tipi_version": 2,
-  "version": "0.15.0",
+  "tipi_version": 3,
+  "version": "0.16.0",
   "source": "https://github.com/rapidforge-io/rapidforge",
   "website": "https://rapidforge.io/",
   "exposable": true,

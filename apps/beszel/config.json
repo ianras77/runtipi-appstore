@@ -11,7 +11,7 @@
     "utilities"
   ],
   "description": "A lightweight server monitoring hub with historical data, docker stats, and alerts.",
-  "tipi_version": 26,
+  "tipi_version": 27,
   "version": "0.21.2",
   "source": "https://github.com/henrygd/beszel",
   "exposable": true,

@@ -7,7 +7,7 @@
   "port": 8000,
   "description": "Bearer-authenticated private Streamable HTTP bridge for Linkwarden with the full tool set, including create, update and delete operations.",
   "version": "0.4.0",
-  "tipi_version": 8,
+  "tipi_version": 9,
   "short_desc": "Private MCP bridge for Linkwarden bookmarks",
   "author": "ni-c",
   "source": "https://github.com/ni-c/linkwarden-mcp",

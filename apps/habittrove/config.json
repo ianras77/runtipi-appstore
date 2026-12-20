@@ -6,7 +6,7 @@
   "dynamic_config": true,
   "port": 41113,
   "id": "habittrove",
-  "tipi_version": 18,
+  "tipi_version": 19,
   "version": "v0.2.31",
   "categories": [
     "data",

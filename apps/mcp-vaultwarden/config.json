@@ -7,7 +7,7 @@
   "port": 3005,
   "description": "Bearer-authenticated private Vaultwarden MCP gateway with full item, folder, attachment and Send tools plus secret reveal. Calls require Ian's own Vaultwarden credentials in X-BW headers; the server stores none.",
   "version": "0.2.83",
-  "tipi_version": 9,
+  "tipi_version": 10,
   "short_desc": "Full Vaultwarden MCP access for Ian's assistant",
   "author": "icoretech",
   "source": "https://github.com/icoretech/warden-mcp",

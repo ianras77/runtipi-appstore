@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "port": 8090,
   "id": "syncthing",
-  "tipi_version": 20,
-  "version": "2.1.7",
+  "tipi_version": 21,
+  "version": "2.2.0",
   "categories": [
     "data",
     "utilities"

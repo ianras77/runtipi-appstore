@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "searxng",
-      "image": "searxng/searxng:latest",
+      "image": "searxng/searxng:2026.12.19-d32e8c0b9",
       "isMain": true,
       "internalPort": 8080,
       "environment": [

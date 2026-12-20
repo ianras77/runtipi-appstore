@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "port": 8181,
   "id": "minuspod",
-  "tipi_version": 2,
-  "version": "2.104.6-cpu",
+  "tipi_version": 3,
+  "version": "2.104.30-cpu",
   "categories": [
     "media",
     "music",

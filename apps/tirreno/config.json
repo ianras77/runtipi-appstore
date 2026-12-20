@@ -11,7 +11,7 @@
     "utilities",
     "security"
   ],
-  "tipi_version": 2,
+  "tipi_version": 3,
   "version": "0.10.1",
   "source": "https://github.com/tirrenotechnologies/tirreno",
   "website": "https://www.tirreno.com/",

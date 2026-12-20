@@ -8,7 +8,7 @@
   "author": "Omeka; Docker image by giocomai",
   "port": 80,
   "categories": ["data"],
-  "tipi_version": 1,
+  "tipi_version": 2,
   "version": "4.2.1",
   "source": "https://github.com/omeka/omeka-s",
   "website": "https://omeka.org/s/",

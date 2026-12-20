@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "port": 8176,
   "id": "worldmonitor",
-  "tipi_version": 2,
-  "version": "2.11.10",
+  "tipi_version": 3,
+  "version": "2.11.11",
   "categories": [
     "data",
     "utilities"

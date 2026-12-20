@@ -6,7 +6,7 @@
   "dynamic_config": true,
   "port": 8107,
   "id": "vaultwarden",
-  "tipi_version": 35,
+  "tipi_version": 36,
   "version": "1.37.5",
   "categories": [
     "utilities"

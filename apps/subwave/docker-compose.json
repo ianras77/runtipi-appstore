@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "caddy",
-      "image": "ghcr.io/perminder-klair/subwave-caddy:1.35.0",
+      "image": "ghcr.io/perminder-klair/subwave-caddy:1.38.0",
       "isMain": true,
       "internalPort": 80,
       "dependsOn": {
@@ -30,7 +30,7 @@
     },
     {
       "name": "broadcast",
-      "image": "ghcr.io/perminder-klair/subwave-broadcast:1.35.0",
+      "image": "ghcr.io/perminder-klair/subwave-broadcast:1.38.0",
       "environment": {
         "ICECAST_SOURCE_PASSWORD": "${ICECAST_SOURCE_PASSWORD:-}",
         "ICECAST_ADMIN_PASSWORD": "${ICECAST_ADMIN_PASSWORD:-}",
@@ -73,7 +73,7 @@
     },
     {
       "name": "controller",
-      "image": "ghcr.io/perminder-klair/subwave-controller:1.35.0",
+      "image": "ghcr.io/perminder-klair/subwave-controller:1.38.0",
       "environment": {
         "NODE_ENV": "production",
         "TZ": "${TZ:-Etc/UTC}",
@@ -114,7 +114,7 @@
     },
     {
       "name": "web",
-      "image": "ghcr.io/perminder-klair/subwave-web:1.35.0",
+      "image": "ghcr.io/perminder-klair/subwave-web:1.38.0",
       "environment": {
         "NODE_ENV": "production",
         "SUBWAVE_HOMEPAGE": "player",
@@ -129,7 +129,7 @@
     },
     {
       "name": "analyzer",
-      "image": "ghcr.io/perminder-klair/subwave-analyzer:1.35.0",
+      "image": "ghcr.io/perminder-klair/subwave-analyzer:1.38.0",
       "volumes": [
         {
           "hostPath": "${APP_DATA_DIR}/state",

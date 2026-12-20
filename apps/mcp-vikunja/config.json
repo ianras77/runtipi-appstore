@@ -7,7 +7,7 @@
   "port": 8080,
   "description": "Bearer-authenticated private HTTP MCP companion for Vikunja with full task, project, label, comment, filter, notification, subscription, view and bucket tools, including deletion.",
   "version": "latest",
-  "tipi_version": 9,
+  "tipi_version": 10,
   "short_desc": "MCP tools for Vikunja tasks and projects",
   "author": "nkcx",
   "source": "https://github.com/nkcx/vikunja-mcp-http",

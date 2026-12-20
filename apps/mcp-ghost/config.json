@@ -7,7 +7,7 @@
   "port": 3100,
   "description": "Authenticated HTTP MCP companion for Ghost with all ghst MCP tool groups enabled, including content writes and destructive Admin API tools.",
   "version": "0.18.3",
-  "tipi_version": 8,
+  "tipi_version": 9,
   "short_desc": "Bearer-authenticated MCP tools for Ghost CMS",
   "author": "TryGhost",
   "source": "https://github.com/TryGhost/ghst",

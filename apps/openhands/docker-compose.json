@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "openhands",
-      "image": "ghcr.io/openhands/agent-canvas:1.38.0",
+      "image": "ghcr.io/openhands/agent-canvas:1.57.0",
       "isMain": true,
       "internalPort": 8000,
       "environment": [

@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "rapidforge",
-      "image": "celdem/rapidforge:v0.15.0",
+      "image": "celdem/rapidforge:v0.16.0",
       "isMain": true,
       "internalPort": 8080,
       "volumes": [

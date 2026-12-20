@@ -7,8 +7,8 @@
   "dynamic_config": true,
   "port": 13378,
   "id": "audiobookshelf",
-  "tipi_version": 160,
-  "version": "2.37.1",
+  "tipi_version": 161,
+  "version": "2.39.0",
   "categories": [
     "books",
     "media"

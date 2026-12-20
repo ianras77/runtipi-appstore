@@ -8,7 +8,7 @@
   "author": "SnappyMail contributors",
   "port": 8888,
   "categories": ["network", "utilities"],
-  "tipi_version": 1,
+  "tipi_version": 2,
   "version": "v2.38.2.1",
   "source": "https://github.com/the-djmaze/snappymail",
   "website": "https://snappymail.eu/",

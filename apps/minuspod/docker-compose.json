@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "minuspod",
-      "image": "ttlequals0/minuspod:2.104.6-cpu",
+      "image": "ttlequals0/minuspod:2.104.30-cpu",
       "isMain": true,
       "internalPort": 8000,
       "environment": [

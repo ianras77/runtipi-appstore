@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "id": "wordpress",
   "description": "WordPress is a popular content management system for creating websites and blogs.",
-  "tipi_version": 22,
-  "version": "7.1.5",
+  "tipi_version": 23,
+  "version": "7.2.0",
   "categories": [
     "social"
   ],

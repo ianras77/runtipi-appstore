@@ -8,7 +8,7 @@
   "author": "Figranium",
   "port": 11345,
   "categories": ["automation", "development"],
-  "tipi_version": 1,
+  "tipi_version": 2,
   "version": "v0.21.2",
   "source": "https://github.com/figranium/figranium",
   "website": "https://figranium.dev/",
