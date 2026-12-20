@@ -20,7 +20,7 @@
     },
     {
       "name": "vaultwarden-mcp-backend",
-      "image": "ghcr.io/icoretech/warden-mcp:0.2.62",
+      "image": "ghcr.io/icoretech/warden-mcp:0.2.83",
       "isMain": false,
       "internalPort": 3005,
       "addToMainNetwork": false,
@@ -28,8 +28,8 @@
         "PORT": "3005",
         "WARDEN_MCP_HOST": "0.0.0.0",
         "KEYCHAIN_ALLOW_ENV_FALLBACK": "false",
-        "READONLY": "true",
-        "NOREVEAL": "true",
+        "READONLY": "false",
+        "NOREVEAL": "false",
         "KEYCHAIN_BW_HOME_ROOT": "/data/bw-profiles"
       },
       "volumes": [

@@ -270,7 +270,7 @@
     },
     {
       "name": "rustfs-init",
-      "image": "alpine:3.22",
+      "image": "alpine:3.25",
       "user": "0:0",
       "command": [
         "sh",

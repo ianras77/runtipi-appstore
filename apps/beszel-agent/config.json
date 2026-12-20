@@ -11,8 +11,8 @@
     "utilities"
   ],
   "description": "This is the agent software for the Beszel app.",
-  "tipi_version": 25,
-  "version": "0.21.1",
+  "tipi_version": 26,
+  "version": "0.21.2-alpine",
   "source": "https://github.com/henrygd/beszel",
   "exposable": false,
   "dynamic_config": true,
@@ -33,5 +33,5 @@
   ],
   "no_gui": true,
   "created_at": 1724537201221,
-  "updated_at": 1776654569300
+  "updated_at": 1796491372018
 }

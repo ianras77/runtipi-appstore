@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "worldmonitor",
-      "image": "ghcr.io/koala73/worldmonitor:2.11.4",
+      "image": "ghcr.io/koala73/worldmonitor:2.11.10",
       "isMain": true,
       "internalPort": 80,
       "environment": [

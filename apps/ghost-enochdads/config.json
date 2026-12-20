@@ -5,8 +5,8 @@
   "available": true,
   "exposable": true,
   "id": "ghost-enochdads",
-  "tipi_version": 159,
-  "version": "6.72.0",
+  "tipi_version": 160,
+  "version": "6.81.2",
   "categories": [
     "social",
     "media"
@@ -65,5 +65,5 @@
   "dynamic_config": true,
   "dynamic": true,
   "created_at": 1691943801422,
-  "updated_at": 1776654569300
+  "updated_at": 1796491372019
 }

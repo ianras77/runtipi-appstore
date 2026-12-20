@@ -3,7 +3,7 @@ services:
 
   wordpress-jogmania:
     container_name: wordpress-jogmania
-    image: wordpress:7.1.3
+    image: wordpress:7.1.5
     environment:
       - WORDPRESS_DB_HOST=wordpress-jogmania-db
       - WORDPRESS_DB_NAME=wordpress-jogmania-db

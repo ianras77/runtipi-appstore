@@ -1,11 +1,11 @@
 module.exports = {
-  extends: ["config:base"],
+  extends: ["config:recommended"],
   onboarding: false,
   requireConfig: false,
   rebaseWhen: "conflicted",
-  gitIgnoredAuthors: ["githubaction@githubaction.com"],
   dependencyDashboard: true,
-  enabledManagers: ["docker-compose", "dockerfile"],
+  enabledManagers: ["docker-compose", "dockerfile", "regex"],
+  labels: ["update-image"],
   hostRules: [
     {
       matchHost: "index.docker.io",
@@ -18,17 +18,48 @@ module.exports = {
       concurrentRequestLimit: 2,
     },
   ],
-  packageRules: [
+  customManagers: [
     {
-      packagePatterns: ["^ghcr.io\\/linuxserver\\/"],
-      versionScheme: "regex:^(?<compatibility>.*?)-(?<major>v?\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)[\\.-]*r?(?<build>\\d+)*-*r?(?<release>\\w+)*"
+      customType: "regex",
+      managerFilePatterns: ["/apps/.*/docker-compose\\.json$/"],
+      matchStrings: [
+        "@tryghost/ghst@(?<currentValue>\\d+\\.\\d+\\.\\d+)",
+      ],
+      depNameTemplate: "@tryghost/ghst",
+      datasourceTemplate: "npm",
     },
     {
-      managers: ["docker-compose", "dockerfile"],
-      packagePatterns: [
-        "^([^\\/]+\\/)?(mysql|mariadb|mongodb|mongo|postgres|redis|immich-.*)(:|$)",
+      customType: "regex",
+      managerFilePatterns: ["/apps/.*/docker-compose\\.json$/"],
+      matchStrings: [
+        "linkwarden-mcp@(?<currentValue>\\d+\\.\\d+\\.\\d+)",
       ],
+      depNameTemplate: "linkwarden-mcp",
+      datasourceTemplate: "npm",
+    },
+    {
+      customType: "regex",
+      managerFilePatterns: ["/apps/.*/docker-compose\\.json$/"],
+      matchStrings: [
+        "supergateway@(?<currentValue>\\d+\\.\\d+\\.\\d+)",
+      ],
+      depNameTemplate: "supergateway",
+      datasourceTemplate: "npm",
+    },
+  ],
+  packageRules: [
+    {
+      description: "Database major upgrades need a deliberate migration review",
+      matchManagers: ["docker-compose", "dockerfile"],
+      matchPackageNames: [
+        "/(^|\\/)(mysql|mariadb|mongodb|mongo|postgres|redis|clickhouse|neo4j)(:|$)/",
+      ],
+      matchUpdateTypes: ["major"],
       enabled: false,
+    },
+    {
+      matchPackageNames: ["/^ghcr.io\\/linuxserver\\//"],
+      versioning: "regex:^(?<compatibility>.*?)-(?<major>v?\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)[\\.-]*r?(?<build>\\d+)*-*r?(?<release>\\w+)*",
     },
   ],
 };

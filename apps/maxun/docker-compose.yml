@@ -126,7 +126,7 @@ services:
       - tipi_main_network
 
   rustfs-init:
-    image: alpine:3.22
+    image: alpine:3.25
     container_name: maxun-rustfs-init
     user: "0:0"
     command: ["sh", "-c", "mkdir -p /data && chown -R 10001:10001 /data"]

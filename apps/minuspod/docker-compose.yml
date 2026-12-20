@@ -1,6 +1,6 @@
 services:
   minuspod:
-    image: ttlequals0/minuspod:2.100.18-cpu
+    image: ttlequals0/minuspod:2.104.6-cpu
     container_name: minuspod
     stop_grace_period: 360s
     ports:

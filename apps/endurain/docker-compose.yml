@@ -3,7 +3,7 @@ version: "3.7"
 services:
   endurain:
     container_name: endurain
-    image: ghcr.io/endurain-project/endurain:v0.20.1
+    image: ghcr.io/endurain-project/endurain:v0.21.2
     restart: unless-stopped
     environment:
       TZ: ${ENDURAIN_TZ}

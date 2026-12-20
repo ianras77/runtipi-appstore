@@ -1,6 +1,6 @@
 services:
   rapidforge:
-    image: celdem/rapidforge:v0.14.0
+    image: celdem/rapidforge:v0.15.0
     restart: unless-stopped
     ports:
       - "${APP_PORT}:8080"

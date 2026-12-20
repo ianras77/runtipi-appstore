@@ -1,0 +1,221 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#site-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Rassy home" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - text: RASSY
+            - generic [ref=e8]: ’S
+            - generic [ref=e9]: ●
+          - generic [ref=e10]: Records, stories & a little curiosity.
+          - link "Rasies (opens in a new tab)" [ref=e12] [cursor=pointer]:
+            - /url: https://rasies.com
+            - text: Rasies
+            - img [ref=e13]
+            - generic [ref=e16]: (opens in a new tab)
+        - navigation "Primary" [ref=e17]:
+          - generic [ref=e18]:
+            - link "Radio" [ref=e19] [cursor=pointer]:
+              - /url: /mr-rassy
+            - link "Music" [ref=e20] [cursor=pointer]:
+              - /url: /mr-rassy/library
+            - link "Learn" [ref=e21] [cursor=pointer]:
+              - /url: /learn
+            - link "Stories" [ref=e22] [cursor=pointer]:
+              - /url: /stories
+            - link "Notebook" [ref=e23] [cursor=pointer]:
+              - /url: /notebook
+          - group [ref=e24]:
+            - generic "More" [ref=e25] [cursor=pointer]:
+              - text: More
+              - generic [ref=e26]: ⌄
+    - main [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - img [ref=e35]
+              - text: MR RASSY // PRIVATE FREQUENCY
+            - heading "Come sit in the room." [level=1] [ref=e41]
+            - paragraph [ref=e42]: A little personal spot for the records, thoughts, odd signals, and people Mr Rassy keeps close.
+          - generic [ref=e43]: THE DOOR IS OPEN
+        - navigation "Mr Rassy sections" [ref=e44]:
+          - link "On air" [ref=e45] [cursor=pointer]:
+            - /url: "#on-air"
+            - img [ref=e46]
+            - text: On air
+          - link "What he keeps" [ref=e52] [cursor=pointer]:
+            - /url: "#what-he-keeps"
+            - img [ref=e53]
+            - text: What he keeps
+          - link "The shelves" [ref=e55] [cursor=pointer]:
+            - /url: /mr-rassy/library
+            - img [ref=e56]
+            - text: The shelves
+          - link "Booth notes" [ref=e59] [cursor=pointer]:
+            - /url: /mr-rassy/notes
+            - img [ref=e60]
+            - text: Booth notes
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - img [ref=e66]
+          - generic [ref=e71]: PRESS PLAY TO LISTEN
+          - generic [ref=e73]:
+            - generic [ref=e74]: Station metadata
+            - generic [ref=e75]: The next record is being cued
+            - generic [ref=e76]: Mr Rassy
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - img [ref=e79]
+            - text: Mr Rassy // the booth
+          - heading "You’re in the station." [level=2] [ref=e85]
+          - paragraph [ref=e86]: A record, a thought, a little company. Make yourself at home.
+          - generic [ref=e87]:
+            - button "Listen in" [ref=e88] [cursor=pointer]:
+              - img [ref=e89]
+              - text: Listen in
+            - link "Browse the stacks" [ref=e91] [cursor=pointer]:
+              - /url: /mr-rassy/library
+          - region "Up next" [ref=e92]:
+            - generic [ref=e93]:
+              - heading "Up next" [level=3] [ref=e94]
+              - generic [ref=e95]: 0 queued
+            - paragraph [ref=e96]: The booth is lining up the next tracks.
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - img [ref=e99]
+              - text: Talk to the booth
+            - generic [ref=e101]:
+              - textbox "Talk to the booth" [ref=e102]:
+                - /placeholder: Ask what Mr Rassy is hearing…
+              - button "Send message" [disabled] [ref=e103]:
+                - img [ref=e104]
+            - status
+            - link "Open the full radio booth →" [ref=e107] [cursor=pointer]:
+              - /url: /radio#booth-chat
+      - region "Mr Rassy station intelligence" [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - img [ref=e113]
+              - text: The booth below the booth
+            - heading "Follow a record out of the booth." [level=2] [ref=e115]
+            - paragraph [ref=e116]: Saved setlists, station play history, and a sample of the shelves. Follow a title, artist, or genre into the searchable catalog.
+          - link "Open the archive" [ref=e117] [cursor=pointer]:
+            - /url: /mr-rassy/library
+            - text: Open the archive
+            - img [ref=e118]
+        - generic "Discovery source status" [ref=e121]:
+          - status [ref=e122]: Loading station status…
+          - status [ref=e123]: Loading saved notes…
+          - paragraph [ref=e124]: Setlists are saved history, not the current queue. Station status does not confirm active playback.
+          - status [ref=e125]: Loading the shelf sample…
+          - status [ref=e126]: Station play history observed 2026-11-14 01:27 UTC. Play counts record station broadcasts, not personal listening history or confirmation of audible playback.
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - img [ref=e129]
+            - generic [ref=e134]: —
+            - generic [ref=e135]: Library
+            - generic [ref=e136]: tracks in the room
+          - generic [ref=e137]:
+            - img [ref=e138]
+            - generic [ref=e140]: —
+            - generic [ref=e141]: Lossless
+            - generic [ref=e142]: closer to the source
+          - generic [ref=e143]:
+            - img [ref=e144]
+            - generic [ref=e146]: "10"
+            - generic [ref=e147]: Plays
+            - generic [ref=e148]: 10 in the 30 days before observation · 2026-11-14 01:27 UTC
+          - generic [ref=e149]:
+            - img [ref=e150]
+            - generic [ref=e152]: —
+            - generic [ref=e153]: Saved notes
+            - generic [ref=e154]: notes not reported
+        - generic [ref=e155]:
+          - generic [ref=e156]:
+            - generic [ref=e157]: From recorded feedback
+            - heading "Records with feedback in the station snapshot" [level=3] [ref=e158]
+            - generic [ref=e160]: Loading saved record leads…
+          - generic [ref=e161]:
+            - generic [ref=e162]: The shape of the shelves
+            - generic [ref=e163]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: Artists in this shelf preview
+                - generic [ref=e167]: Loading artists…
+              - generic [ref=e168]:
+                - generic [ref=e169]: Genres in this shelf preview
+                - generic [ref=e171]: Loading genres…
+        - generic [ref=e172]:
+          - generic [ref=e173]: Most played
+          - paragraph [ref=e174]: Counts and rankings observed 2026-11-14 01:27 UTC.
+          - heading "The records played most often by the station." [level=3] [ref=e175]
+          - generic [ref=e176]:
+            - link "01 Neil Young - Harvest - Heart of Gold (Live) 17 1 plays 0 min" [ref=e177] [cursor=pointer]:
+              - /url: /mr-rassy/library?q=Neil+Young+-+Harvest+-+Heart+of+Gold+%28Live%29&quality=all&track=3bd3e17709d7cc7f&artist=17#record-shelves
+              - generic [ref=e178]: "01"
+              - generic [ref=e179]:
+                - generic [ref=e180]: Neil Young - Harvest - Heart of Gold (Live)
+                - generic [ref=e181]: "17"
+              - generic [ref=e182]:
+                - generic [ref=e183]: 1 plays
+                - generic [ref=e184]: 0 min
+            - link "02 White Light White Heat SHM-CD 3 The Velvet Underground 1 plays 59 min" [ref=e185] [cursor=pointer]:
+              - /url: /mr-rassy/library?q=White+Light+White+Heat+SHM-CD+3&quality=all&track=15ebdf91620de9e7&artist=The+Velvet+Underground#record-shelves
+              - generic [ref=e186]: "02"
+              - generic [ref=e187]:
+                - generic [ref=e188]: White Light White Heat SHM-CD 3
+                - generic [ref=e189]: The Velvet Underground
+              - generic [ref=e190]:
+                - generic [ref=e191]: 1 plays
+                - generic [ref=e192]: 59 min
+            - link "03 One Kind Favor Lightnin’ Hopkins 1 plays 3 min" [ref=e193] [cursor=pointer]:
+              - /url: /mr-rassy/library?q=One+Kind+Favor&quality=all&track=5bb1d3d5ac14a80e&artist=Lightnin%E2%80%99+Hopkins#record-shelves
+              - generic [ref=e194]: "03"
+              - generic [ref=e195]:
+                - generic [ref=e196]: One Kind Favor
+                - generic [ref=e197]: Lightnin’ Hopkins
+              - generic [ref=e198]:
+                - generic [ref=e199]: 1 plays
+                - generic [ref=e200]: 3 min
+            - link "04 Fixing a Hole The Beatles 1 plays 3 min" [ref=e201] [cursor=pointer]:
+              - /url: /mr-rassy/library?q=Fixing+a+Hole&quality=all&track=9bd68eb7d3552b42&artist=The+Beatles#record-shelves
+              - generic [ref=e202]: "04"
+              - generic [ref=e203]:
+                - generic [ref=e204]: Fixing a Hole
+                - generic [ref=e205]: The Beatles
+              - generic [ref=e206]:
+                - generic [ref=e207]: 1 plays
+                - generic [ref=e208]: 3 min
+            - link "05 Let It Shine The Stills–Young Band 1 plays 5 min" [ref=e209] [cursor=pointer]:
+              - /url: /mr-rassy/library?q=Let+It+Shine&quality=all&track=4ebc085f0e2724d4&artist=The+Stills%E2%80%93Young+Band#record-shelves
+              - generic [ref=e210]: "05"
+              - generic [ref=e211]:
+                - generic [ref=e212]: Let It Shine
+                - generic [ref=e213]: The Stills–Young Band
+              - generic [ref=e214]:
+                - generic [ref=e215]: 1 plays
+                - generic [ref=e216]: 5 min
+          - generic [ref=e217]:
+            - generic [ref=e218]: Artists with the most recorded plays
+            - generic [ref=e219]:
+              - link "The Beatles 2" [ref=e220] [cursor=pointer]:
+                - /url: /mr-rassy/library?q=The+Beatles&quality=all#record-shelves
+              - link "The Stills–Young Band 1" [ref=e221] [cursor=pointer]:
+                - /url: /mr-rassy/library?q=The+Stills%E2%80%93Young+Band&quality=all#record-shelves
+              - link "David Bowie 1" [ref=e222] [cursor=pointer]:
+                - /url: /mr-rassy/library?q=David+Bowie&quality=all#record-shelves
+              - link "Red Hot Chili Peppers 1" [ref=e223] [cursor=pointer]:
+                - /url: /mr-rassy/library?q=Red+Hot+Chili+Peppers&quality=all#record-shelves
+              - link "Lightnin’ Hopkins 1" [ref=e224] [cursor=pointer]:
+                - /url: /mr-rassy/library?q=Lightnin%E2%80%99+Hopkins&quality=all#record-shelves
+    - button "Open Rassy signal" [ref=e225] [cursor=pointer]:
+      - img [ref=e227]
+      - generic [ref=e229]:
+        - generic [ref=e230]: Rassy signal
+        - generic [ref=e231]: Shelf Murmur
+        - generic [ref=e232]: Finding a signal…
+  - alert [ref=e233]

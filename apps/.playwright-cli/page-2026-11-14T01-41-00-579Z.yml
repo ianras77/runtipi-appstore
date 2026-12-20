@@ -1,0 +1,221 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#site-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "Rassy home" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - text: RASSY
+          - generic [ref=e7]: ’S
+          - generic [ref=e8]: ●
+        - generic [ref=e9]: Records, stories & a little curiosity.
+        - navigation "Primary" [ref=e10]:
+          - generic [ref=e11]:
+            - link "Radio" [ref=e12] [cursor=pointer]:
+              - /url: /mr-rassy
+            - link "Music" [ref=e13] [cursor=pointer]:
+              - /url: /mr-rassy/library
+            - link "Learn" [ref=e14] [cursor=pointer]:
+              - /url: /learn
+            - link "Stories" [ref=e15] [cursor=pointer]:
+              - /url: /stories
+            - link "Notebook" [ref=e16] [cursor=pointer]:
+              - /url: /notebook
+          - group [ref=e17]:
+            - generic "More" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: More
+              - generic [ref=e20]: ⌄
+        - link "Rasies (opens in a new tab)" [ref=e22] [cursor=pointer]:
+          - /url: https://www.rasies.com
+          - text: Rasies
+          - img [ref=e23]
+          - generic [ref=e26]: (opens in a new tab)
+    - main [ref=e28]:
+      - generic [ref=e36]:
+        - generic [ref=e38]: Ian Rasmussen // home signal
+        - generic [ref=e40]:
+          - generic [ref=e41]: Welcome to my world
+          - heading "Rassy’s dot Com" [level=1] [ref=e42]
+          - generic [ref=e43]:
+            - generic:
+              - img
+            - generic [ref=e44]:
+              - generic [ref=e45]: Come on in.
+              - paragraph [ref=e46]: Records, stories, and things worth getting curious about. Find a room and stay a while.
+              - generic [ref=e48]: Mr Rassy Radio
+              - paragraph [ref=e49]: Booth updates are not available yet. You can still explore the station.
+          - generic [ref=e50]:
+            - link "Visit the station" [ref=e51] [cursor=pointer]:
+              - /url: /mr-rassy
+              - img [ref=e52]
+              - text: Visit the station
+            - link "Talk to Mr Rassy" [ref=e58] [cursor=pointer]:
+              - /url: /mr-rassy#booth-chat
+              - img [ref=e59]
+              - text: Talk to Mr Rassy
+            - link "Booth notes" [ref=e61] [cursor=pointer]:
+              - /url: /mr-rassy/notes
+              - img [ref=e62]
+              - text: Booth notes
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - img [ref=e68]
+          - generic [ref=e73]: PRESS PLAY TO LISTEN
+          - generic [ref=e75]:
+            - generic [ref=e76]: Station metadata
+            - generic [ref=e77]: The next record is being cued
+            - generic [ref=e78]: Mr Rassy
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - img [ref=e81]
+            - text: Mr Rassy // the booth
+          - heading "You’re in the station." [level=2] [ref=e87]
+          - paragraph [ref=e88]: A record, a thought, a little company. Make yourself at home.
+          - generic [ref=e89]:
+            - button "Listen in" [ref=e90] [cursor=pointer]:
+              - img [ref=e91]
+              - text: Listen in
+            - link "Browse the stacks" [ref=e93] [cursor=pointer]:
+              - /url: /mr-rassy/library
+          - region "Up next" [ref=e94]:
+            - generic [ref=e95]:
+              - heading "Up next" [level=3] [ref=e96]
+              - generic [ref=e97]: 0 queued
+            - paragraph [ref=e98]: The booth is lining up the next tracks.
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - img [ref=e101]
+              - text: Talk to the booth
+            - generic [ref=e103]:
+              - textbox "Talk to the booth" [ref=e104]:
+                - /placeholder: Ask what Mr Rassy is hearing…
+              - button "Send message" [disabled] [ref=e105]:
+                - img [ref=e106]
+            - status
+            - link "Open the full radio booth →" [ref=e109] [cursor=pointer]:
+              - /url: /mr-rassy#booth-chat
+      - region "Small doors. Big rooms." [ref=e110]:
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - generic [ref=e113]: The app constellation
+            - heading "Small doors. Big rooms." [level=2] [ref=e114]
+          - generic [ref=e115]: 01—07 / explore
+        - generic [ref=e116]:
+          - link "Mr Rassy" [ref=e117] [cursor=pointer]:
+            - /url: /mr-rassy
+            - generic [ref=e118]:
+              - generic [ref=e119]: 01 · Radio
+              - generic [ref=e120]: ↗
+            - heading "Mr Rassy" [level=3] [ref=e121]
+            - paragraph [ref=e122]: Tune in, browse the library, and ask what is playing.
+            - generic [ref=e123]: Open →
+          - link "The Curiosity Room" [ref=e124] [cursor=pointer]:
+            - /url: /learn
+            - generic [ref=e125]:
+              - generic [ref=e126]: 02 · Learn
+              - generic [ref=e127]: ↗
+            - heading "The Curiosity Room" [level=3] [ref=e128]
+            - paragraph [ref=e129]: Find an idea, try it out, and pick up where you left off.
+            - generic [ref=e130]: Open →
+          - link "Dungeon Master" [ref=e131] [cursor=pointer]:
+            - /url: /dungeon-master
+            - generic [ref=e132]:
+              - generic [ref=e133]: 03 · DM
+              - generic [ref=e134]: ↗
+            - heading "Dungeon Master" [level=3] [ref=e135]
+            - paragraph [ref=e136]: Continue a campaign or make a new world.
+            - generic [ref=e137]: Open →
+          - link "Minecraft" [ref=e138] [cursor=pointer]:
+            - /url: /minecraft
+            - generic [ref=e139]:
+              - generic [ref=e140]: 04 · MC
+              - generic [ref=e141]: ↗
+            - heading "Minecraft" [level=3] [ref=e142]
+            - paragraph [ref=e143]: See the world, players, builds, and events.
+            - generic [ref=e144]: Open →
+          - link "Stories" [ref=e145] [cursor=pointer]:
+            - /url: /stories
+            - generic [ref=e146]:
+              - generic [ref=e147]: 05 · Stories
+              - generic [ref=e148]: ↗
+            - heading "Stories" [level=3] [ref=e149]
+            - paragraph [ref=e150]: Keep listening to the family story shelf.
+            - generic [ref=e151]: Open →
+          - link "Family Photo Book" [ref=e152] [cursor=pointer]:
+            - /url: /family
+            - generic [ref=e153]:
+              - generic [ref=e154]: 06 · Family
+              - generic [ref=e155]: ↗
+            - heading "Family Photo Book" [level=3] [ref=e156]
+            - paragraph [ref=e157]: A private archive of the people and moments that matter.
+            - generic [ref=e158]: Open →
+          - link "Notebook" [ref=e159] [cursor=pointer]:
+            - /url: /notebook
+            - generic [ref=e160]:
+              - generic [ref=e161]: 07 · Notes
+              - generic [ref=e162]: ↗
+            - heading "Notebook" [level=3] [ref=e163]
+            - paragraph [ref=e164]: A running notebook from around here.
+            - generic [ref=e165]: Open →
+      - region "The year before fifty." [ref=e166]:
+        - generic [ref=e167]:
+          - generic [ref=e168]: Field notebook
+          - heading "The year before fifty." [level=2] [ref=e169]
+          - paragraph [ref=e170]: A twelve-month notebook for looking back at the year I arrived, and forward from here.
+        - status [ref=e172]: Loading the latest field note…
+        - link "Open the year notebook" [ref=e174] [cursor=pointer]:
+          - /url: /notebook
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - generic [ref=e177]:
+            - generic [ref=e178]: Family Photo Book
+            - heading "A few frames from home." [level=2] [ref=e179]
+          - link "Open the book →" [ref=e180] [cursor=pointer]:
+            - /url: /family
+        - generic [ref=e181]: The photo book is quiet right now.
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - generic [ref=e188]: Rassy’s dot Com
+            - paragraph [ref=e189]: A radio station, a game table, and the life around them.
+          - generic "Booth updates are not available yet. You can still explore the station." [ref=e190]:
+            - generic [ref=e191]: Mr Rassy Radio
+            - generic [ref=e193]: Booth updates unavailable
+        - navigation "Footer" [ref=e194]:
+          - link "Radio" [ref=e195] [cursor=pointer]:
+            - /url: /mr-rassy
+          - link "Music" [ref=e196] [cursor=pointer]:
+            - /url: /mr-rassy/library
+          - link "Learn" [ref=e197] [cursor=pointer]:
+            - /url: /learn
+          - link "Stories" [ref=e198] [cursor=pointer]:
+            - /url: /stories
+          - link "Notebook" [ref=e199] [cursor=pointer]:
+            - /url: /notebook
+          - link "Booth notes" [ref=e200] [cursor=pointer]:
+            - /url: /mr-rassy/notes
+          - link "Dungeon Master" [ref=e201] [cursor=pointer]:
+            - /url: /dungeon-master
+          - link "Minecraft" [ref=e202] [cursor=pointer]:
+            - /url: /minecraft
+          - link "Photos" [ref=e203] [cursor=pointer]:
+            - /url: /photos
+          - link "Reports" [ref=e204] [cursor=pointer]:
+            - /url: /reports
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - img [ref=e207]
+            - text: "Keep the station nearby:"
+          - generic [ref=e213]:
+            - link "MP3 stream" [ref=e214] [cursor=pointer]:
+              - /url: /api/radio/stream?quality=mp3
+            - link "Lossless stream" [ref=e215] [cursor=pointer]:
+              - /url: /api/radio/stream?quality=lossless
+            - link "Podcast feed" [ref=e216] [cursor=pointer]:
+              - /url: /real-life-bedtime-stories/feed.xml
+            - generic [ref=e217]: Ian Rasmussen
+    - button "Open Rassy signal" [ref=e218] [cursor=pointer]:
+      - img [ref=e220]
+      - generic [ref=e222]: Finding a signal
+  - alert [ref=e223]

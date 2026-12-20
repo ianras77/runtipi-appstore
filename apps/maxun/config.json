@@ -6,7 +6,7 @@
   "dynamic_config": true,
   "port": 8183,
   "id": "maxun",
-  "tipi_version": 1,
+  "tipi_version": 2,
   "version": "latest",
   "categories": [
     "automation",
@@ -100,6 +100,6 @@
     "amd64"
   ],
   "created_at": 1792974798254,
-  "updated_at": 1792974798254,
+  "updated_at": 1796491372022,
   "min_tipi_version": "4.5.0"
 }

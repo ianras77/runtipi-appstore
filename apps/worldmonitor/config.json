@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "port": 8176,
   "id": "worldmonitor",
-  "tipi_version": 1,
-  "version": "2.11.4",
+  "tipi_version": 2,
+  "version": "2.11.10",
   "categories": [
     "data",
     "utilities"
@@ -32,6 +32,6 @@
     "amd64"
   ],
   "created_at": 1792966872115,
-  "updated_at": 1792966872115,
+  "updated_at": 1796491372040,
   "min_tipi_version": "4.5.0"
 }

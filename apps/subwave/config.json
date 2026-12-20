@@ -7,14 +7,21 @@
   "description": "Run a shared Icecast radio station from your Navidrome library. Includes the web player, admin console, AI DJ controller, audio analysis, and a persistent broadcast state directory.",
   "author": "Perminder Klair",
   "port": 80,
-  "categories": ["media", "music", "ai"],
-  "tipi_version": 1,
-  "version": "v1.28.0",
+  "categories": [
+    "media",
+    "music",
+    "ai"
+  ],
+  "tipi_version": 2,
+  "version": "1.35.0",
   "source": "https://github.com/perminder-klair/subwave",
   "website": "https://www.getsubwave.com/",
   "exposable": true,
   "dynamic_config": true,
-  "supported_architectures": ["amd64", "arm64"],
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
   "form_fields": [
     {
       "type": "text",
@@ -39,5 +46,5 @@
     }
   ],
   "created_at": 1793491200000,
-  "updated_at": 1793491200000
+  "updated_at": 1796491372023
 }

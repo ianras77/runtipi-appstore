@@ -1,0 +1,66 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#site-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "Rassy home" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - text: RASSY
+          - generic [ref=e7]: ’S
+          - generic [ref=e8]: ●
+        - generic [ref=e9]: Records, stories & a little curiosity.
+        - navigation "Primary" [ref=e10]:
+          - generic [ref=e11]:
+            - link "Radio" [ref=e12] [cursor=pointer]:
+              - /url: /mr-rassy
+            - link "Music" [ref=e13] [cursor=pointer]:
+              - /url: /mr-rassy/library
+            - link "Learn" [ref=e14] [cursor=pointer]:
+              - /url: /learn
+            - link "Stories" [ref=e15] [cursor=pointer]:
+              - /url: /stories
+            - link "Notebook" [ref=e16] [cursor=pointer]:
+              - /url: /notebook
+          - group [ref=e17]:
+            - generic "More" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: More
+              - generic [ref=e20]: ⌄
+        - link "Rasies (opens in a new tab)" [ref=e22] [cursor=pointer]:
+          - /url: https://www.rasies.com
+          - text: Rasies
+          - img [ref=e23]
+          - generic [ref=e26]: (opens in a new tab)
+    - main [ref=e29]:
+      - link "Skip to explorations" [ref=e30] [cursor=pointer]:
+        - /url: "#learning:workspace"
+      - complementary "Learning library" [ref=e31]:
+        - generic [ref=e32]:
+          - link "The Curiosity Room" [ref=e33] [cursor=pointer]:
+            - /url: /learn
+          - paragraph [ref=e34]: Small explorations, with room to grow.
+        - generic [ref=e35]: Find a module
+        - searchbox "Find a module" [ref=e36]
+        - generic [ref=e37]: Explore a topic
+        - combobox "Explore a topic" [ref=e38]:
+          - option "All topics" [selected]
+        - navigation "Published modules" [ref=e39]:
+          - paragraph [ref=e40]: Published modules
+        - paragraph [ref=e41]: Completion stays in this browser when storage is available. Reflections are kept only for your visit.
+      - generic [ref=e43]:
+        - paragraph [ref=e44]: A small room for big questions
+        - heading "What are you curious about?" [level=1] [ref=e45]
+        - paragraph [ref=e46]: Choose a short exploration, take what is useful, and follow the questions that stay with you.
+        - status
+        - generic [ref=e47]:
+          - strong [ref=e48]: No published explorations are available yet.
+          - paragraph [ref=e49]: This room is ready for its first module. In the meantime, you can explore the stories or browse the music shelves.
+          - generic [ref=e50]:
+            - link "Browse stories" [ref=e51] [cursor=pointer]:
+              - /url: /stories
+            - link "Browse music" [ref=e52] [cursor=pointer]:
+              - /url: /mr-rassy/library
+    - button "Open Rassy signal" [ref=e53] [cursor=pointer]:
+      - img [ref=e55]
+      - generic [ref=e57]: Finding a signal
+  - alert [ref=e58]

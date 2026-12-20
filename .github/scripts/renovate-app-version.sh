@@ -1,60 +1,70 @@
-#!/bin/bash
-# This script copies the version from docker-compose.yml to config.json.
+#!/usr/bin/env bash
+set -euo pipefail
 
-app_name=$1
+# Keep the Runtipi catalog recipe in step with Renovate image changes. Invoke
+# once per top-level app directory after Renovate updates docker-compose.yml.
+app_id=${1:?Usage: renovate-app-version.sh <app-id>}
+app_dir="apps/$app_id"
+config_file="$app_dir/config.json"
 
-# find all docker-compose files under apps/$app_name (there should be only one)
-docker_compose_files=$(find apps/"$app_name" -name docker-compose.yml)
+if [[ ! -f "$config_file" ]]; then
+  echo "Missing $config_file" >&2
+  exit 1
+fi
 
-for docker_compose_file in $docker_compose_files; do
-  # Assuming that the app version will be from the first docker image
-  first_service=$(yq '.services | keys | .[0]' "$docker_compose_file")
+compose_files=()
+while IFS= read -r -d '' file; do
+  compose_files+=("$file")
+done < <(find "$app_dir" -type f -name docker-compose.yml \
+  ! -path '*/.history/*' ! -name 'docker-compose.generated.yml' \
+  ! -name 'docker-compose.dev.yml' -print0)
 
-  image=$(yq .services."$first_service".image "$docker_compose_file")
+if ((${#compose_files[@]} == 0)); then
+  echo "No docker-compose.yml found under $app_dir; nothing to synchronize."
+  exit 0
+fi
 
-  # Only apply changes if the format is <image>:<version>
-  if [[ "$image" == *":"* ]]; then
-    version=$(cut -d ":" -f2- <<<"$image")
+for yaml_file in "${compose_files[@]}"; do
+  json_file="${yaml_file%docker-compose.yml}docker-compose.json"
+  [[ -f "$json_file" ]] || continue
 
-    # Trim the "v" prefix
-    trimmed_version=${version/#"v"/}
-
-    # ------------------- Update config.json -------------------
-    config_file=${docker_compose_file/docker-compose.yml/config.json}
-
-    current_config_version=$(jq -r '.version' "$config_file")
-    echo "Current config version: $current_config_version"
-
-    if [[ "$current_config_version" != "$trimmed_version" ]]; then
-      # Update the version in config.json
-      contents="$(jq --arg trimmed_version "$trimmed_version" '.version=$trimmed_version' "$config_file")"
-      echo "${contents}" >"$config_file"
-
-      # ------------------- Update docker-compose.json -------------------
-      # Update the version in docker-compose.json if it exists
-      if [[ -f ${docker_compose_file/docker-compose.yml/docker-compose.json} ]]; then
-        compose_file=${docker_compose_file/docker-compose.yml/docker-compose.json}
-
-        echo "Updating $compose_file with version $image"
-
-        main_service_index=$(yq '.services | to_entries[] | select(.value.isMain == true) | .key' "$compose_file")
-
-        # apply trimmed version to docker-compose.json's main service
-        contents="$(jq --arg image "$image" --arg main_service_index "$main_service_index" '.services[$main_service_index | tonumber].image=$image' "$compose_file")"
-        echo "${contents}" >"$compose_file"
-        npx @biomejs/biome check "$compose_file" --write
-      fi
-
-      # ------------------- Update config.json -------------------
-      tipi_version=$(jq -r '.tipi_version' "$config_file")
-      tipi_version=$((tipi_version + 1))
-
-      created_at=$(jq -r '.created_at // 0' "$config_file")
-      updated_at=$(date +%s | awk '{print int($1*1000)}')
-
-      contents="$(jq --argjson tipi_version "$tipi_version" --argjson created_at "$created_at" --argjson updated_at "$updated_at" '.tipi_version = $tipi_version | .created_at = $created_at | .updated_at = $updated_at' "$config_file")"
-      echo "${contents}" >"$config_file"
-      npx @biomejs/biome check "$config_file" --write
-    fi
-  fi
+  yaml_services=$(yq -o=json '.services // {}' "$yaml_file")
+  jq --argjson yaml "$yaml_services" '
+    reduce (.services[] | {name, image} | select(.image != null)) as $service
+      (.services |= map(if .name == $service.name then .image = $service.image else . end))
+  ' "$json_file" > "$json_file.tmp"
+  mv "$json_file.tmp" "$json_file"
 done
+
+# Catalog version tracks the main app image when it has a semantic version.
+# For app versions embedded in npm commands, keep the two known MCP packages
+# aligned as well; other dependency-only changes still bump tipi_version.
+main_json="$app_dir/docker-compose.json"
+main_image=""
+if [[ -f "$main_json" ]]; then
+  main_image=$(jq -r '.services[] | select(.isMain == true) | .image // empty' "$main_json" | head -n 1)
+fi
+
+version=""
+if [[ "$main_image" == *:* && "$main_image" != *@* ]]; then
+  version=${main_image##*:}
+  version=${version#v}
+  if [[ ! "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?([+-][A-Za-z0-9.-]+)?$ ]]; then
+    version=""
+  fi
+fi
+
+if [[ "$app_id" == "mcp-ghost" && -f "$main_json" ]]; then
+  version=$(grep -Eo '@tryghost/ghst@[0-9]+\.[0-9]+\.[0-9]+' "$main_json" | head -n 1 | cut -d@ -f3 || true)
+fi
+if [[ "$app_id" == "mcp-linkwarden" && -f "$main_json" ]]; then
+  version=$(grep -Eo 'linkwarden-mcp@[0-9]+\.[0-9]+\.[0-9]+' "$main_json" | head -n 1 | cut -d@ -f2 || true)
+fi
+
+jq --arg version "$version" '
+  .tipi_version = ((.tipi_version // 0) + 1)
+  | if $version != "" then .version = $version else . end
+' "$config_file" > "$config_file.tmp"
+mv "$config_file.tmp" "$config_file"
+
+echo "Synchronized $app_id; bumped tipi_version once."

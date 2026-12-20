@@ -7,14 +7,20 @@
   "description": "Self-host the Graphiti graph service with a persistent Neo4j database. Bring an OpenAI API key for graph extraction and embeddings. The reference API has no authentication; keep it private and do not expose it to untrusted networks.",
   "author": "Zep",
   "port": 8000,
-  "categories": ["ai", "data"],
-  "tipi_version": 1,
-  "version": "0.30.2",
+  "categories": [
+    "ai",
+    "data"
+  ],
+  "tipi_version": 2,
+  "version": "0.32.1",
   "source": "https://github.com/getzep/graphiti",
   "website": "https://help.getzep.com/graphiti",
   "exposable": false,
   "dynamic_config": true,
-  "supported_architectures": ["amd64", "arm64"],
+  "supported_architectures": [
+    "amd64",
+    "arm64"
+  ],
   "form_fields": [
     {
       "type": "password",
@@ -32,5 +38,5 @@
     }
   ],
   "created_at": 1793491200000,
-  "updated_at": 1793491200000
+  "updated_at": 1796491372021
 }

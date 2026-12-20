@@ -3,7 +3,7 @@ services:
 
   wordpress-jupiterseek:
     container_name: wordpress-jupiterseek
-    image: wordpress:7.1.3
+    image: wordpress:7.1.5
     environment:
       - WORDPRESS_DB_HOST=wordpress-jupiterseek-db
       - WORDPRESS_DB_NAME=wordpress-jupiterseek-db

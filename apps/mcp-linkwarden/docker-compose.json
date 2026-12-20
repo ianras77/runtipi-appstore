@@ -17,8 +17,7 @@
       "environment": {
         "LINKWARDEN_URL": "${LINKWARDEN_URL}",
         "LINKWARDEN_TOKEN": "${LINKWARDEN_TOKEN}",
-        "LINKWARDEN_READ_ONLY": "true",
-        "LINKWARDEN_ALLOW_TOOLS": "essential",
+        "LINKWARDEN_READ_ONLY": "false",
         "MCP_AUTH_TOKEN": "${MCP_AUTH_TOKEN}"
       }
     }

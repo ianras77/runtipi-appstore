@@ -1,0 +1,22 @@
+{
+  "$schema": "../dynamic-compose-schema.json",
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "openhands",
+      "image": "ghcr.io/openhands/agent-canvas:1.38.0",
+      "isMain": true,
+      "internalPort": 8000,
+      "environment": [
+        {"key": "PORT", "value": "8000"},
+        {"key": "LOCAL_BACKEND_API_KEY", "value": "${LOCAL_BACKEND_API_KEY}"},
+        {"key": "OH_SECRET_KEY", "value": "${OH_SECRET_KEY}"},
+        {"key": "AGENT_CANVAS_DISABLE_TELEMETRY", "value": "1"}
+      ],
+      "volumes": [
+        {"hostPath": "${APP_DATA_DIR}/data", "containerPath": "/home/openhands/.openhands"},
+        {"hostPath": "${APP_DATA_DIR}/projects", "containerPath": "/projects"}
+      ]
+    }
+  ]
+}

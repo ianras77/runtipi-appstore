@@ -1,0 +1,158 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#site-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Rassy home" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - text: RASSY
+            - generic [ref=e8]: ’S
+            - generic [ref=e9]: ●
+          - generic [ref=e10]: Records, stories & a little curiosity.
+          - link "Rasies (opens in a new tab)" [ref=e12] [cursor=pointer]:
+            - /url: https://rasies.com
+            - text: Rasies
+            - img [ref=e13]
+            - generic [ref=e16]: (opens in a new tab)
+        - navigation "Primary" [ref=e17]:
+          - generic [ref=e18]:
+            - link "Radio" [ref=e19] [cursor=pointer]:
+              - /url: /mr-rassy
+            - link "Music" [ref=e20] [cursor=pointer]:
+              - /url: /mr-rassy/library
+            - link "Learn" [ref=e21] [cursor=pointer]:
+              - /url: /learn
+            - link "Stories" [ref=e22] [cursor=pointer]:
+              - /url: /stories
+            - link "Notebook" [ref=e23] [cursor=pointer]:
+              - /url: /notebook
+          - group [ref=e24]:
+            - generic "More" [ref=e25] [cursor=pointer]:
+              - text: More
+              - generic [ref=e26]: ⌄
+    - main [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - img [ref=e35]
+              - text: MR RASSY // PRIVATE FREQUENCY
+            - heading "Come sit in the room." [level=1] [ref=e41]
+            - paragraph [ref=e42]: A little personal spot for the records, thoughts, odd signals, and people Mr Rassy keeps close.
+          - generic [ref=e43]: THE DOOR IS OPEN
+        - navigation "Mr Rassy sections" [ref=e44]:
+          - link "On air" [ref=e45] [cursor=pointer]:
+            - /url: "#on-air"
+            - img [ref=e46]
+            - text: On air
+          - link "What he keeps" [ref=e52] [cursor=pointer]:
+            - /url: "#what-he-keeps"
+            - img [ref=e53]
+            - text: What he keeps
+          - link "The shelves" [ref=e55] [cursor=pointer]:
+            - /url: /mr-rassy/library
+            - img [ref=e56]
+            - text: The shelves
+          - link "Booth notes" [ref=e59] [cursor=pointer]:
+            - /url: /mr-rassy/notes
+            - img [ref=e60]
+            - text: Booth notes
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - img [ref=e66]
+          - generic [ref=e71]: PRESS PLAY TO LISTEN
+          - generic [ref=e73]:
+            - generic [ref=e74]: Station metadata
+            - generic [ref=e75]: The next record is being cued
+            - generic [ref=e76]: Mr Rassy
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - img [ref=e79]
+            - text: Mr Rassy // the booth
+          - heading "You’re in the station." [level=2] [ref=e85]
+          - paragraph [ref=e86]: A record, a thought, a little company. Make yourself at home.
+          - generic [ref=e87]:
+            - button "Listen in" [ref=e88] [cursor=pointer]:
+              - img [ref=e89]
+              - text: Listen in
+            - link "Browse the stacks" [ref=e91] [cursor=pointer]:
+              - /url: /mr-rassy/library
+          - region "Up next" [ref=e92]:
+            - generic [ref=e93]:
+              - heading "Up next" [level=3] [ref=e94]
+              - generic [ref=e95]: 0 queued
+            - paragraph [ref=e96]: The booth is lining up the next tracks.
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - img [ref=e99]
+              - text: Talk to the booth
+            - generic [ref=e101]:
+              - textbox "Talk to the booth" [ref=e102]:
+                - /placeholder: Ask what Mr Rassy is hearing…
+              - button "Send message" [disabled] [ref=e103]:
+                - img [ref=e104]
+            - status
+            - link "Open the full radio booth →" [ref=e107] [cursor=pointer]:
+              - /url: /radio#booth-chat
+      - region "Mr Rassy station intelligence" [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - img [ref=e113]
+              - text: The booth below the booth
+            - heading "Follow a record out of the booth." [level=2] [ref=e115]
+            - paragraph [ref=e116]: Saved setlists, station play history, and a sample of the shelves. Follow a title, artist, or genre into the searchable catalog.
+          - link "Open the archive" [ref=e117] [cursor=pointer]:
+            - /url: /mr-rassy/library
+            - text: Open the archive
+            - img [ref=e118]
+        - generic "Discovery source status" [ref=e121]:
+          - status [ref=e122]: Loading station status…
+          - status [ref=e123]: Loading saved notes…
+          - paragraph [ref=e124]: Setlists are saved history, not the current queue. Station status does not confirm active playback.
+          - status [ref=e125]: Loading the shelf sample…
+          - status [ref=e126]: Loading station play history… Play counts record station broadcasts, not personal listening history or confirmation of audible playback.
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - img [ref=e129]
+            - generic [ref=e134]: —
+            - generic [ref=e135]: Library
+            - generic [ref=e136]: tracks in the room
+          - generic [ref=e137]:
+            - img [ref=e138]
+            - generic [ref=e140]: —
+            - generic [ref=e141]: Lossless
+            - generic [ref=e142]: closer to the source
+          - generic [ref=e143]:
+            - img [ref=e144]
+            - generic [ref=e146]: —
+            - generic [ref=e147]: Plays
+            - generic [ref=e148]: play history not reported
+          - generic [ref=e149]:
+            - img [ref=e150]
+            - generic [ref=e152]: —
+            - generic [ref=e153]: Saved notes
+            - generic [ref=e154]: notes not reported
+        - generic [ref=e155]:
+          - generic [ref=e156]:
+            - generic [ref=e157]: From recorded feedback
+            - heading "Records with feedback in the station snapshot" [level=3] [ref=e158]
+            - generic [ref=e160]: Loading saved record leads…
+          - generic [ref=e161]:
+            - generic [ref=e162]: The shape of the shelves
+            - generic [ref=e163]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: Artists in this shelf preview
+                - generic [ref=e167]: Loading artists…
+              - generic [ref=e168]:
+                - generic [ref=e169]: Genres in this shelf preview
+                - generic [ref=e171]: Loading genres…
+    - button "Open Rassy signal" [ref=e172] [cursor=pointer]:
+      - img [ref=e174]
+      - generic [ref=e176]:
+        - generic [ref=e177]: Rassy signal
+        - generic [ref=e178]: Rassy Signal
+        - generic [ref=e179]: A little discovery
+  - alert [ref=e180]
